@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern blog platform to share your stories, ideas, and knowledge with the world.">
+  <meta name="keywords" content="blog, articles, writing, stories">
+  <title>Luminaire Blog — Share Your Stories</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+  <!-- ═══ Navigation ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#/" class="nav-logo" id="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">Luminaire</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#/" class="nav-link" data-route="home">Home</a>
+        <a href="#/explore" class="nav-link" data-route="explore">Explore</a>
+        <!-- Auth links: toggled by JS -->
+        <div class="nav-auth" id="nav-auth-guest">
+          <a href="#/login" class="nav-link" data-route="login">Sign In</a>
+          <a href="#/register" class="nav-link nav-btn-primary" data-route="register">Get Started</a>
+        </div>
+        <div class="nav-auth hidden" id="nav-auth-user">
+          <a href="#/create" class="nav-link nav-btn-create" data-route="create">
+            <span class="create-icon">+</span> Write
+          </a>
+          <a href="#/my-posts" class="nav-link" data-route="my-posts">My Posts</a>
+          <button class="nav-link nav-btn-logout" id="btn-logout">Logout</button>
+        </div>
+      </div>
+      <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ Toast Container ═══ -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ═══ Main App Container ═══ -->
+  <main class="app-container" id="app">
+    <!-- Content rendered by JS router -->
+  </main>
+
+  <!-- ═══ Modal Overlay ═══ -->
+  <div class="modal-overlay hidden" id="modal-overlay">
+    <div class="modal-content" id="modal-content">
+      <!-- Modal content rendered by JS -->
+    </div>
+  </div>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-icon">◆</span>
+        <span>Luminaire Blog</span>
+      </div>
+      <p class="footer-text">Share your stories with the world. Built with ❤️</p>
+      <div class="footer-links">
+        <a href="#/">Home</a>
+        <a href="#/explore">Explore</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Animated Background ═══ -->
+  <div class="bg-mesh" aria-hidden="true"></div>
+
+  <!-- App Script -->
+  <script src="/js/app.js"></script>
+</body>
+</html>
